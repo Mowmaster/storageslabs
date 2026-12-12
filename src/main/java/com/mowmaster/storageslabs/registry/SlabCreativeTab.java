@@ -18,8 +18,9 @@ public class SlabCreativeTab
     // Every slab at every tier
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("storageslabs", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.storageslabs"))
-            .withTabsBefore(CreativeModeTabs.FUNCTIONAL_BLOCKS)
-            .icon(() -> SlabBlocks.GRID_ITEM.get().getDefaultInstance())
+            // The 1x1 slab at the top tier (Nether Star): its storageslabs:tier component makes its item model show
+            // the tier's colour through the storageslabs:slab_body item tint
+            .icon(() -> StorageSlabItem.withTier(SlabBlocks.SINGLE_ITEM.get(), SlabTier.STAR))
             .displayItems((parameters, output) -> {
                 for (DeferredItem<StorageSlabItem> item : java.util.List.of(SlabBlocks.SINGLE_ITEM, SlabBlocks.COMPACTING_ITEM, SlabBlocks.GRID_ITEM))
                 {

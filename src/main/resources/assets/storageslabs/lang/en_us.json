@@ -25,7 +25,7 @@
   "message.storageslabs.filter_present": "This slab already has a filter",
 
   "guide.storageslabs.crafting.title": "Storage Slabs: crafting",
-  "guide.storageslabs.crafting.1": "A Storage Slab holds lots of one thing: bundle, chest, bundle... in a row, chests on the outside.",
+  "guide.storageslabs.crafting.1": "A Storage Slab holds lots of one thing: a bundle between two chests.",
   "guide.storageslabs.crafting.2": "A Grid Storage Slab has 54 slots, nine shown at a time: a chest between two bundles.",
   "guide.storageslabs.crafting.3": "A Compacting Storage Slab packs nuggets, ingots and blocks into one store: a piston between two bundles.",
 

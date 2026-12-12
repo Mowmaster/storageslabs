@@ -143,8 +143,8 @@ dependencies {
     // minecraft_version (gradle.properties). Double quotes: Groovy only fills in ${...} inside a "double-quoted" string.
     jarJar(implementation(group: 'com.mowmaster.mowlib', name: "mowlib-${minecraft_version}")) {
         version {
-            strictly '[0.0.4,1.0.0)'
-            prefer '0.0.5'
+            strictly '[0.0.7,1.0.0)'
+            prefer '0.0.7'
         }
     }
 }

@@ -1,0 +1,314 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.filters.title"
+  },
+  "items": [
+    "storageslabs:slab_single",
+    "storageslabs:slab_compacting",
+    "storageslabs:slab_grid"
+  ],
+  "order": 4,
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 10
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.filters.1"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 100
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "item": {
+        "id": "mowlib:filter_item",
+        "count": 1,
+        "components": {
+          "mowlib:filter_data": {
+            "mowlib:items": {
+              "blacklist": false,
+              "list": [
+                {
+                  "id": "minecraft:iron_ingot"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "place",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=1]",
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "filter": {
+          "id": "mowlib:filter_item",
+          "count": 1,
+          "components": {
+            "mowlib:filter_data": {
+              "mowlib:items": {
+                "blacklist": false,
+                "list": [
+                  {
+                    "id": "minecraft:iron_ingot"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 70
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.filters.2"
+      },
+      "point": [
+        2.5,
+        1.28125,
+        3.0
+      ],
+      "side": "below",
+      "ticks": 110
+    },
+    {
+      "type": "highlight",
+      "from": [
+        2.03,
+        1.25,
+        2.03
+      ],
+      "to": [
+        2.97,
+        1.3125,
+        2.97
+      ],
+      "color": "#FFFFFF",
+      "ticks": 110
+    },
+    {
+      "type": "idle",
+      "ticks": 110
+    },
+    {
+      "type": "place",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=2]",
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "filter": {
+          "id": "mowlib:filter_item",
+          "count": 1,
+          "components": {
+            "mowlib:filter_data": {
+              "mowlib:items": {
+                "blacklist": true,
+                "list": [
+                  {
+                    "id": "minecraft:cobblestone"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.filters.3"
+      },
+      "point": [
+        2.5,
+        1.28125,
+        3.0
+      ],
+      "side": "below",
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.filters.4"
+      },
+      "ticks": 110
+    },
+    {
+      "type": "idle",
+      "ticks": 110
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.filters.5"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "button": "left",
+      "item": "mowlib:tool_filter"
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "place",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.filters.6"
+      },
+      "ticks": 90
+    },
+    {
+      "type": "idle",
+      "ticks": 90
+    }
+  ]
+}

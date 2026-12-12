@@ -1,0 +1,628 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.grid.title"
+  },
+  "items": [
+    "storageslabs:slab_grid"
+  ],
+  "order": 2,
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 1,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:gold_ingot"
+                    },
+                    "amount": 40
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 2,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:copper_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 3,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:redstone"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 4,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:diamond"
+                    },
+                    "amount": 12
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 5,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:emerald"
+                    },
+                    "amount": 20
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 6,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:coal"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 7,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:lapis_lazuli"
+                    },
+                    "amount": 30
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 8,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:quartz"
+                    },
+                    "amount": 50
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 10
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.grid.1"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 120
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "item": "minecraft:diamond"
+    },
+    {
+      "type": "idle",
+      "ticks": 120
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.grid.2"
+      },
+      "point": [
+        2.9375,
+        1.5781,
+        2.5
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "highlight",
+      "from": [
+        2.875,
+        1.5625,
+        2.4531
+      ],
+      "to": [
+        2.9844,
+        1.5781,
+        2.5469
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "click",
+      "point": [
+        2.9375,
+        1.5781,
+        2.5
+      ]
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 1,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 1,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:gold_ingot"
+                    },
+                    "amount": 40
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 2,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:copper_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 3,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:redstone"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 4,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:diamond"
+                    },
+                    "amount": 12
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 5,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:emerald"
+                    },
+                    "amount": 20
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 6,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:coal"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 7,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:lapis_lazuli"
+                    },
+                    "amount": 30
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 8,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:quartz"
+                    },
+                    "amount": 50
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 9,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:oak_log"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 10,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:cobblestone"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 13,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:bone"
+                    },
+                    "amount": 22
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.grid.3"
+      },
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "click",
+      "point": [
+        2.0625,
+        1.5781,
+        2.5
+      ]
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 1,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:gold_ingot"
+                    },
+                    "amount": 40
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 2,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:copper_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 3,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:redstone"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 4,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:diamond"
+                    },
+                    "amount": 12
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 5,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:emerald"
+                    },
+                    "amount": 20
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 6,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:coal"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 7,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:lapis_lazuli"
+                    },
+                    "amount": 30
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 8,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:quartz"
+                    },
+                    "amount": 50
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 9,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:oak_log"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 10,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:cobblestone"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 13,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:bone"
+                    },
+                    "amount": 22
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.grid.4"
+      },
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.upgrades.title"
+  },
+  "items": [
+    "storageslabs:slab_single",
+    "storageslabs:slab_compacting",
+    "storageslabs:slab_grid"
+  ],
+  "order": 5,
+  "plate": {
+    "width": 0
+  },
+  "steps": [
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.upgrades.1"
+      },
+      "ticks": 120
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        "#c:ingots/copper",
+        "#c:ingots/copper",
+        "#c:ingots/copper",
+        "#c:ingots/copper",
+        "storageslabs:slab_grid",
+        "#c:ingots/copper",
+        "#c:ingots/copper",
+        "#c:ingots/copper",
+        "#c:ingots/copper"
+      ],
+      "result": {
+        "id": "storageslabs:slab_grid",
+        "components": {
+          "storageslabs:tier": 1
+        }
+      },
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        "#c:ingots/iron",
+        "#c:ingots/iron",
+        "#c:ingots/iron",
+        "#c:ingots/iron",
+        {
+          "id": "storageslabs:slab_grid",
+          "components": {
+            "storageslabs:tier": 1
+          }
+        },
+        "#c:ingots/iron",
+        "#c:ingots/iron",
+        "#c:ingots/iron",
+        "#c:ingots/iron"
+      ],
+      "result": {
+        "id": "storageslabs:slab_grid",
+        "components": {
+          "storageslabs:tier": 2
+        }
+      },
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        "#c:ingots/gold",
+        "#c:ingots/gold",
+        "#c:ingots/gold",
+        "#c:ingots/gold",
+        {
+          "id": "storageslabs:slab_grid",
+          "components": {
+            "storageslabs:tier": 2
+          }
+        },
+        "#c:ingots/gold",
+        "#c:ingots/gold",
+        "#c:ingots/gold",
+        "#c:ingots/gold"
+      ],
+      "result": {
+        "id": "storageslabs:slab_grid",
+        "components": {
+          "storageslabs:tier": 3
+        }
+      },
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        "#c:gems/diamond",
+        "#c:gems/diamond",
+        "#c:gems/diamond",
+        "#c:gems/diamond",
+        {
+          "id": "storageslabs:slab_grid",
+          "components": {
+            "storageslabs:tier": 3
+          }
+        },
+        "#c:gems/diamond",
+        "#c:gems/diamond",
+        "#c:gems/diamond",
+        "#c:gems/diamond"
+      ],
+      "result": {
+        "id": "storageslabs:slab_grid",
+        "components": {
+          "storageslabs:tier": 4
+        }
+      },
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        "#c:ingots/netherite",
+        "#c:ingots/netherite",
+        "#c:ingots/netherite",
+        "#c:ingots/netherite",
+        {
+          "id": "storageslabs:slab_grid",
+          "components": {
+            "storageslabs:tier": 4
+          }
+        },
+        "#c:ingots/netherite",
+        "#c:ingots/netherite",
+        "#c:ingots/netherite",
+        "#c:ingots/netherite"
+      ],
+      "result": {
+        "id": "storageslabs:slab_grid",
+        "components": {
+          "storageslabs:tier": 5
+        }
+      },
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        "#c:nether_stars",
+        "#c:nether_stars",
+        "#c:nether_stars",
+        "#c:nether_stars",
+        {
+          "id": "storageslabs:slab_grid",
+          "components": {
+            "storageslabs:tier": 5
+          }
+        },
+        "#c:nether_stars",
+        "#c:nether_stars",
+        "#c:nether_stars",
+        "#c:nether_stars"
+      ],
+      "result": {
+        "id": "storageslabs:slab_grid",
+        "components": {
+          "storageslabs:tier": 6
+        }
+      },
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.upgrades.2"
+      },
+      "ticks": 110
+    },
+    {
+      "type": "idle",
+      "ticks": 110
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.upgrades.3"
+      },
+      "ticks": 120
+    },
+    {
+      "type": "idle",
+      "ticks": 120
+    }
+  ]
+}

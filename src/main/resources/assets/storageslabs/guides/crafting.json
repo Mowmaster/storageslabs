@@ -1,0 +1,97 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.crafting.title"
+  },
+  "items": [
+    "storageslabs:slab_single",
+    "storageslabs:slab_compacting",
+    "storageslabs:slab_grid"
+  ],
+  "order": 0,
+  "plate": {
+    "width": 0
+  },
+  "steps": [
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.crafting.1"
+      },
+      "ticks": 100
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        [],
+        [],
+        [],
+        "minecraft:chest",
+        "#minecraft:bundles",
+        "minecraft:chest",
+        [],
+        [],
+        []
+      ],
+      "result": "storageslabs:slab_single",
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.crafting.2"
+      },
+      "ticks": 100
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        [],
+        [],
+        [],
+        "#minecraft:bundles",
+        "minecraft:chest",
+        "#minecraft:bundles",
+        [],
+        [],
+        []
+      ],
+      "result": "storageslabs:slab_grid",
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.crafting.3"
+      },
+      "ticks": 100
+    },
+    {
+      "type": "crafting",
+      "grid": [
+        [],
+        [],
+        [],
+        "#minecraft:bundles",
+        "minecraft:piston",
+        "#minecraft:bundles",
+        [],
+        [],
+        []
+      ],
+      "result": "storageslabs:slab_compacting",
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    }
+  ]
+}

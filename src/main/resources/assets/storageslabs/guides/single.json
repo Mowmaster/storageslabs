@@ -1,0 +1,225 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.single.title"
+  },
+  "items": [
+    "storageslabs:slab_single"
+  ],
+  "order": 2,
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_single[facing=up,filter_status=0]"
+    },
+    {
+      "type": "idle",
+      "ticks": 10
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.single.1"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 64
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.single.2"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ]
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 640
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.single.3"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 110
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "button": "left"
+    },
+    {
+      "type": "idle",
+      "ticks": 50
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "button": "left",
+      "sneak": true
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 575
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.single.4"
+      },
+      "ticks": 80
+    },
+    {
+      "type": "idle",
+      "ticks": 80
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import com.mowmaster.mowlib.client.CBItemRenderer;
 import com.mowmaster.mowlib.client.MowLibClientParticles;
+import com.mowmaster.mowlib.guide.client.GuideContext;
 import com.mowmaster.mowlib.transport.TransportType;
 import com.mowmaster.mowlib.transport.TransportTypes;
 import com.mowmaster.mowlib.util.CBPixelBox;
@@ -70,7 +71,9 @@ public class StorageSlabRenderer<T extends BaseSlabBlockEntity> extends CBItemRe
         Level level = slab.getLevel();
         state.facing = slab.facing();
         state.kind = slab.kind();
-        float time = level == null ? 0 : (level.getGameTime() % 24000) + partialTick;
+        // MowLib's GuideContext.ticks: the world's game time, or in a guide scene (where there is no level) the scene's
+        // own time, so experience and energy still pulse there and pause / replay with the scene
+        float time = GuideContext.ticks(level, partialTick);
         List<CBPixelBox> cells = state.kind.cells();
         state.cells = Math.min(cells.size(), MAX_CELLS);
         for (int cell = 0; cell < state.cells; cell++)

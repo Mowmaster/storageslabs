@@ -1,0 +1,135 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.tiers.title"
+  },
+  "items": [
+    "storageslabs:slab_single",
+    "storageslabs:slab_compacting",
+    "storageslabs:slab_grid"
+  ],
+  "order": 6,
+  "plate": {
+    "width": 7,
+    "depth": 3
+  },
+  "camera": {
+    "yaw": 20,
+    "pitch": 35,
+    "zoom": 1
+  },
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        0,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 0
+      },
+      "ticks": 6
+    },
+    {
+      "type": "show",
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 1
+      },
+      "ticks": 6
+    },
+    {
+      "type": "show",
+      "pos": [
+        2,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 2
+      },
+      "ticks": 6
+    },
+    {
+      "type": "show",
+      "pos": [
+        3,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 3
+      },
+      "ticks": 6
+    },
+    {
+      "type": "show",
+      "pos": [
+        4,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 4
+      },
+      "ticks": 6
+    },
+    {
+      "type": "show",
+      "pos": [
+        5,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 5
+      },
+      "ticks": 6
+    },
+    {
+      "type": "show",
+      "pos": [
+        6,
+        1,
+        1
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "tier": 6
+      },
+      "ticks": 6
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.tiers.1"
+      },
+      "ticks": 110
+    },
+    {
+      "type": "idle",
+      "ticks": 110
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.tiers.2"
+      },
+      "ticks": 90
+    },
+    {
+      "type": "idle",
+      "ticks": 90
+    }
+  ]
+}

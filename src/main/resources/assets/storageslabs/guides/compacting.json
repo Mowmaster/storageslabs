@@ -1,0 +1,215 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.compacting.title"
+  },
+  "items": [
+    "storageslabs:slab_compacting"
+  ],
+  "order": 2,
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_compacting[facing=up,filter_status=0]"
+    },
+    {
+      "type": "idle",
+      "ticks": 10
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.compacting.1"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.7109
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.7109
+      ],
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 20
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "compacting": {
+          "tiers": [
+            {
+              "item": "minecraft:iron_nugget",
+              "value": 1
+            },
+            {
+              "item": "minecraft:iron_ingot",
+              "value": 9
+            },
+            {
+              "item": "minecraft:iron_block",
+              "value": 81
+            }
+          ],
+          "total": 180,
+          "page": 0,
+          "capacity": 1728
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.compacting.2"
+      },
+      "ticks": 120
+    },
+    {
+      "type": "highlight",
+      "from": [
+        2.125,
+        1.5,
+        2.5469
+      ],
+      "to": [
+        2.875,
+        1.55,
+        2.875
+      ],
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "highlight",
+      "from": [
+        2.125,
+        1.5,
+        2.125
+      ],
+      "to": [
+        2.4688,
+        1.55,
+        2.4531
+      ],
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "highlight",
+      "from": [
+        2.5625,
+        1.5,
+        2.125
+      ],
+      "to": [
+        2.875,
+        1.55,
+        2.4531
+      ],
+      "ticks": 40
+    },
+    {
+      "type": "idle",
+      "ticks": 40
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.compacting.3"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.7109
+      ],
+      "ticks": 100
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.7109
+      ],
+      "button": "left"
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "compacting": {
+          "tiers": [
+            {
+              "item": "minecraft:iron_nugget",
+              "value": 1
+            },
+            {
+              "item": "minecraft:iron_ingot",
+              "value": 9
+            },
+            {
+              "item": "minecraft:iron_block",
+              "value": 81
+            }
+          ],
+          "total": 99,
+          "page": 0,
+          "capacity": 1728
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 70
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.compacting.4"
+      },
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    }
+  ]
+}

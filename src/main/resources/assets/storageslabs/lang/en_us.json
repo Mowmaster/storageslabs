@@ -22,5 +22,61 @@
   "tooltip.storageslabs.filter_blacklist": "Blacklist: %s",
 
   "message.storageslabs.empty_slot": "Empty",
-  "message.storageslabs.filter_present": "This slab already has a filter"
+  "message.storageslabs.filter_present": "This slab already has a filter",
+
+  "guide.storageslabs.crafting.title": "Storage Slabs: crafting",
+  "guide.storageslabs.crafting.1": "A Storage Slab holds lots of one thing: bundle, chest, bundle... in a row, chests on the outside.",
+  "guide.storageslabs.crafting.2": "A Grid Storage Slab has 54 slots, nine shown at a time: a chest between two bundles.",
+  "guide.storageslabs.crafting.3": "A Compacting Storage Slab packs nuggets, ingots and blocks into one store: a piston between two bundles.",
+
+  "guide.storageslabs.placing.title": "Storage Slabs: placing",
+  "guide.storageslabs.placing.1": "The storage side faces away from the face you place it against. On the floor it faces up...",
+  "guide.storageslabs.placing.2": "...on a wall it faces out. It can face all six ways, even down from a ceiling.",
+  "guide.storageslabs.placing.3": "Everything here works the same on any side: you always use the storage side.",
+
+  "guide.storageslabs.single.title": "Storage Slab: putting in and taking out",
+  "guide.storageslabs.single.1": "Right-click the top with an item to put the stack in. It holds 3456 of one item.",
+  "guide.storageslabs.single.2": "Right-click with an empty hand: every matching item in your inventory goes in.",
+  "guide.storageslabs.single.3": "Left-click takes one out. Sneak and left-click for a whole stack. Left-clicking the top never breaks it.",
+  "guide.storageslabs.single.4": "Hoppers and pipes can put in and take out from any side.",
+
+  "guide.storageslabs.grid.title": "Grid Storage Slab: nine slots at a time",
+  "guide.storageslabs.grid.1": "Each of the nine squares is its own slot, holding 64 of one item (more once upgraded). Right-click a square to put things in it, left-click to take them out.",
+  "guide.storageslabs.grid.2": "There are 54 slots: six pages of nine. Click the arrows on the rails to turn the page...",
+  "guide.storageslabs.grid.3": "...or look at it and scroll, or use MowLib's page keys. A message over the hotbar says which page you're on.",
+  "guide.storageslabs.grid.4": "If the square you click is full or holds something else, the rest goes to other slots already holding that item.",
+
+  "guide.storageslabs.compacting.title": "Compacting Storage Slab",
+  "guide.storageslabs.compacting.1": "Put in anything that crafts into a block and back: nuggets, ingots or blocks.",
+  "guide.storageslabs.compacting.2": "It keeps one store and shows it as every form at once: 2 blocks, 20 ingots, 180 nuggets. Nothing is crafted, so nothing is lost.",
+  "guide.storageslabs.compacting.3": "Left-click a square to take that form out: a block from the wide one, ingots or nuggets from the small ones.",
+  "guide.storageslabs.compacting.4": "It holds 1728 of the biggest form (1728 iron blocks), more once upgraded. Emptied, it takes any other family.",
+
+  "guide.storageslabs.other.title": "Storage Slabs: fluids, energy and experience",
+  "guide.storageslabs.other.1": "Any slot can hold a fluid instead of items: right-click it with a bucket or tank.",
+  "guide.storageslabs.other.2": "Right-click with an empty bucket, or left-click holding one, to fill it back up. Sneak to store a full bucket as an item instead.",
+  "guide.storageslabs.other.3": "Energy and experience go in and out with pipes and cables (or anything you hold that stores them). Left-click an experience slot to take a level.",
+  "guide.storageslabs.other.4": "Each item a slot can hold is worth 1000 mB of fluid (a bucket), 20000 FE of energy, or one level of experience.",
+
+  "guide.storageslabs.filters.title": "Storage Slabs: filters",
+  "guide.storageslabs.filters.1": "Every Storage Slab takes one MowLib filter. Hold the filter in your offhand and right-click the slab.",
+  "guide.storageslabs.filters.2": "The band round the middle turns white for a whitelist: only what's on the filter's list goes in, by hand or by pipe.",
+  "guide.storageslabs.filters.3": "With a blacklist it turns black: everything goes in except what's listed.",
+  "guide.storageslabs.filters.4": "A filter set to Extract decides what can be taken out instead. On a Compacting slab, it decides which families an empty slab may start.",
+  "guide.storageslabs.filters.5": "To take the filter out, hold the Filter Tool in your offhand and left-click the slab.",
+  "guide.storageslabs.filters.6": "Hold G over a filter for how to set up its list. A broken slab keeps its filter.",
+
+  "guide.storageslabs.upgrades.1": "Upgrade a slab one tier at a time: put it in the middle of a crafting grid with eight of the next tier's material round it. Everything in it comes along.",
+  "guide.storageslabs.upgrades.2": "Copper doubles what each slot holds, iron x4, gold x8, diamond x16, netherite x64.",
+  "guide.storageslabs.upgrades.3": "A nether star is the last tier: the Storage Slab and Compacting slab hold over 2 billion, and the Grid gets 108 slots at x128.",
+  "guide.storageslabs.upgrades.title": "Storage Slabs: upgrades",
+
+  "guide.storageslabs.tiers.1": "Each tier gives the slab its material's colour: stone, copper, iron, gold, diamond, netherite and nether star.",
+  "guide.storageslabs.tiers.2": "Once you dye a slab it keeps your colour through every upgrade.",
+  "guide.storageslabs.tiers.title": "Storage Slabs: tier colours",
+
+  "guide.storageslabs.dyeing.title": "Storage Slabs: dyeing and breaking",
+  "guide.storageslabs.dyeing.1": "Right-click a side with a dye to colour it (dyes clicked on the top are stored instead). Dyes mix like leather armour; the dye isn't used up.",
+  "guide.storageslabs.dyeing.2": "You can also dye the item in a crafting grid, or use a Color Palette or Color Picker.",
+  "guide.storageslabs.dyeing.3": "Break it and nothing spills: the item keeps everything inside, its tier, colour and filter. Its tooltip shows what it holds."
 }

@@ -1,0 +1,252 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.other.title"
+  },
+  "items": [
+    "storageslabs:slab_single",
+    "storageslabs:slab_grid"
+  ],
+  "order": 3,
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]",
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 10
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.other.1"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "item": "minecraft:lava_bucket"
+    },
+    {
+      "type": "idle",
+      "ticks": 30
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 4,
+              "contents": {
+                "type": "mowlib:fluids",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:lava"
+                    },
+                    "amount": 1000
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "idle",
+      "ticks": 60
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.other.2"
+      },
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 110
+    },
+    {
+      "type": "click",
+      "point": [
+        2.5,
+        1.5,
+        2.5
+      ],
+      "item": "minecraft:bucket",
+      "button": "left"
+    },
+    {
+      "type": "idle",
+      "ticks": 110
+    },
+    {
+      "type": "data",
+      "pos": [
+        2,
+        1,
+        2
+      ],
+      "data": {
+        "contents": {
+          "page": 0,
+          "slots": [
+            {
+              "slot": 0,
+              "contents": {
+                "type": "mowlib:items",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:iron_ingot"
+                    },
+                    "amount": 64
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 4,
+              "contents": {
+                "type": "mowlib:fluids",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:lava"
+                    },
+                    "amount": 1000
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 5,
+              "contents": {
+                "type": "mowlib:fluids",
+                "contents": [
+                  {
+                    "resource": {
+                      "id": "minecraft:water"
+                    },
+                    "amount": 8000
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 7,
+              "contents": {
+                "type": "mowlib:energy",
+                "contents": [
+                  {
+                    "resource": {},
+                    "amount": 400000
+                  }
+                ]
+              }
+            },
+            {
+              "slot": 8,
+              "contents": {
+                "type": "mowlib:experience",
+                "contents": [
+                  {
+                    "resource": {},
+                    "amount": 1395
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.other.3"
+      },
+      "point": [
+        2.7812,
+        1.5,
+        2.7812
+      ],
+      "ticks": 120
+    },
+    {
+      "type": "idle",
+      "ticks": 120
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.other.4"
+      },
+      "ticks": 110
+    },
+    {
+      "type": "idle",
+      "ticks": 110
+    }
+  ]
+}

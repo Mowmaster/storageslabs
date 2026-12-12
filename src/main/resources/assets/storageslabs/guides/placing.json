@@ -1,0 +1,87 @@
+{
+  "title": {
+    "translate": "guide.storageslabs.placing.title"
+  },
+  "items": [
+    "storageslabs:slab_single",
+    "storageslabs:slab_compacting",
+    "storageslabs:slab_grid"
+  ],
+  "order": 1,
+  "steps": [
+    {
+      "type": "show",
+      "pos": [
+        1,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=up,filter_status=0]"
+    },
+    {
+      "type": "idle",
+      "ticks": 10
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.placing.1"
+      },
+      "point": [
+        1.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 90
+    },
+    {
+      "type": "idle",
+      "ticks": 90
+    },
+    {
+      "type": "show",
+      "pos": [
+        3,
+        1,
+        1
+      ],
+      "state": "minecraft:stone_bricks"
+    },
+    {
+      "type": "show",
+      "pos": [
+        3,
+        1,
+        2
+      ],
+      "state": "storageslabs:slab_grid[facing=south,filter_status=0]"
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.placing.2"
+      },
+      "point": [
+        3.5,
+        1.5,
+        2.5
+      ],
+      "ticks": 100
+    },
+    {
+      "type": "idle",
+      "ticks": 100
+    },
+    {
+      "type": "text",
+      "text": {
+        "translate": "guide.storageslabs.placing.3"
+      },
+      "ticks": 80
+    },
+    {
+      "type": "idle",
+      "ticks": 80
+    }
+  ]
+}
